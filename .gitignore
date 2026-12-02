@@ -18,3 +18,9 @@ yarn-error.log
 # /.vscode
 /vendor
 /backup
+
+# Lokal saja, tidak untuk di-push
+error_log
+/phpMyAdmin
+/z_catatan
+*.zip
