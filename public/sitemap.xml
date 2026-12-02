@@ -1,0 +1,920 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+    <url>
+        <loc>https://hmjti.unwahas.ac.id</loc>
+            <changefreq>daily</changefreq>
+        <priority>1.0</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/setting/home/hero.jpg</image:loc>
+    <image:caption>Karmapack</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/tentang/sejarah</loc>
+        <lastmod>2023-10-30T16:28:29+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+            </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/tentang/kepengurusan/struktur</loc>
+        <lastmod>2024-10-19T21:26:08+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+            </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/tentang/kepengurusan/periode</loc>
+        <lastmod>2024-05-09T00:46:58+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+            </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/shared/files/shares/add_art_dan_ghbo_karmapack.pdf</loc>
+        <lastmod>2024-10-19T21:26:15+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+            </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/bidang</loc>
+        <lastmod>2024-05-09T00:53:13+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+            </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/tentang/kepengurusan/bidang/2022-2023-komunikasi-dan-informasi</loc>
+        <lastmod>2023-10-30T16:29:37+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+            </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/tentang/kepengurusan/bidang/2022-2023-pengembangan-nalar-dan-intelektual</loc>
+        <lastmod>2023-10-30T16:29:49+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+            </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/tentang/kepengurusan/bidang/2022-2023-minat-dan-bakat</loc>
+        <lastmod>2023-10-30T16:30:22+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+            </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/tentang/kepengurusan/bidang/2022-2023-pengembangan-aparatur-organisasi</loc>
+        <lastmod>2023-02-18T06:37:57+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+            </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/tentang/kepengurusan/bidang/2022-2023-pengembangan-kode-etik-dan-akhlakul-karimah</loc>
+        <lastmod>2023-10-30T16:38:06+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+            </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/tentang/kepengurusan/bidang/2022-2023-sosial-masyarakat</loc>
+        <lastmod>2023-02-18T06:38:08+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+            </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/tentang/kepengurusan/bidang/2022-2023-keperempuanan</loc>
+        <lastmod>2023-10-30T16:38:26+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+            </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/anggota</loc>
+        <lastmod>2024-05-14T15:34:54+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+            </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/galeri</loc>
+        <lastmod>2024-05-14T15:34:54+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+            </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/pendaftaran/sensus</loc>
+        <lastmod>2024-05-14T15:34:54+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+            </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/kontak</loc>
+        <lastmod>2024-05-14T15:34:54+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+            </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/artikel</loc>
+        <lastmod>2024-05-14T15:34:54+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+            </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/Struktur Organisasi</loc>
+        <lastmod>2024-10-27T10:10:36+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.8</priority>
+            </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/muhammadmasud</loc>
+        <lastmod>2024-10-19T20:41:44+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/muhammad-mas-ud20241019204144.jpg</image:loc>
+    <image:caption>MUHAMMAD MAS&#039;UD</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/tegarmus</loc>
+        <lastmod>2023-11-05T23:47:57+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/ukir20231021163818.png</image:loc>
+    <image:caption>Tegar Widya Mustofa</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/aprilia20231028185602</loc>
+        <lastmod>2023-10-28T18:56:26+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/aprilia2023102818560220231028185626.png</image:loc>
+    <image:caption>aprilia</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/shafira-bintang-juliant-qadr20231028221706</loc>
+        <lastmod>2023-11-05T16:40:28+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/shafira-bintang-juliant-qadr2023102822170620231105164028.jpg</image:loc>
+    <image:caption>SHAFIRA BINTANG JULIANT QADR</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/azmi-firdous20231028225428</loc>
+        <lastmod>2023-11-05T16:43:14+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/azmi-firdous2023102822542820231030132312.jpg</image:loc>
+    <image:caption>Azmi Firdous</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/zulfikar-rifqi20231029123305</loc>
+        <lastmod>2023-11-05T18:14:35+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/zulfikar-rifqi2023102912330520231105181435.JPG</image:loc>
+    <image:caption>ZULFIKAR RIFQI</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/muhammad-nafiudin20231029123614</loc>
+        <lastmod>2023-10-31T15:19:41+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Muhammad Nafiudin</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/kofi-anan-ma20231030103840</loc>
+        <lastmod>2023-10-30T14:04:46+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/kofi-anan-ma2023103010384020231030130842.png</image:loc>
+    <image:caption>Kofi Anan MA</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/aprilaaar</loc>
+        <lastmod>2023-10-30T14:18:13+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/aprilaaar20231030141813.jpg</image:loc>
+    <image:caption>ASIH SEPTI APRILA ROBBANI</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/riski-prayoga20231030141718</loc>
+        <lastmod>2023-10-30T14:17:18+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Riski Prayoga</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/kmuzaa20231030170446</loc>
+        <lastmod>2023-10-31T16:51:42+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/kmuzaa2023103017044620231031165142.JPG</image:loc>
+    <image:caption>KHIAN MUZAKY</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/nur-kumala20231030172226</loc>
+        <lastmod>2023-11-05T16:41:00+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/nur-kumala2023103017222620231030173231.png</image:loc>
+    <image:caption>NUR KUMALA</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/zakkina-dzilhij-maulidya20231030172439</loc>
+        <lastmod>2023-10-30T17:24:39+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Zakkina Dzilhij Maulidya</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/fania-dwi-wardani20231030172530</loc>
+        <lastmod>2023-11-01T06:51:44+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/fania-dwi-wardani2023103017253020231101065144.jpg</image:loc>
+    <image:caption>Fania Dwi Wardani</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/fithrotin-na-imul-farida20231030173020</loc>
+        <lastmod>2023-10-30T17:47:31+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/fithrotin-na-imul-farida2023103017302020231030174731.jpeg</image:loc>
+    <image:caption>Fithrotin Na&#039;imul Farida</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/wahyunafa</loc>
+        <lastmod>2023-10-31T16:43:34+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/wahyu-nafa-lutfiyana2023103017500420231031164305.jpg</image:loc>
+    <image:caption>WAHYU NAFA LUTFIYANA</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/achadiyat-sufi-al-ghofiqi20231030180146</loc>
+        <lastmod>2023-10-30T18:38:30+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/achadiyat-sufi-al-ghofiqi2023103018014620231030183830.png</image:loc>
+    <image:caption>ACHADIYAT SUFI AL GHOFIQI</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/rizqullah-hilmi-arif-hendarto20231031120539</loc>
+        <lastmod>2023-10-31T12:29:56+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/rizqullah-hilmi-arif-hendarto2023103112053920231031122956.JPG</image:loc>
+    <image:caption>RIZQULLAH HILMI ARIF HENDARTO</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/amanda-septiyaning-putri20231031120634</loc>
+        <lastmod>2023-10-31T12:31:45+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>AMANDA SEPTIYANING PUTRI</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/fidah-</loc>
+        <lastmod>2023-11-06T05:07:04+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/himatul-mustafidah2023103112154720231106050704.jpg</image:loc>
+    <image:caption>Himatul Mustafidah</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/muchamad-asyroful-umam20231031131741</loc>
+        <lastmod>2023-11-02T21:55:21+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/muchamad-asyroful-umam2023103113174120231102215521.png</image:loc>
+    <image:caption>Muchamad Asyroful Umam</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/cindy-hadiratin-hafila20231031143909</loc>
+        <lastmod>2023-10-31T14:39:09+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Cindy Hadiratin Hafila</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/nailakamilasavitri</loc>
+        <lastmod>2023-10-31T15:08:51+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Naila Kamila Savitri</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/leoni-ashari-putri20231031152953</loc>
+        <lastmod>2023-10-31T15:29:53+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Leoni Ashari Putri</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/varadila-maya-risti20231031153030</loc>
+        <lastmod>2023-10-31T19:20:27+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Varadila Maya Risti</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/dini-kristin20231031181250</loc>
+        <lastmod>2023-11-13T08:30:21+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Dini Kristin</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/muhammad-nur-haromain20231101172204</loc>
+        <lastmod>2023-11-01T17:22:04+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>muhammad nur haromain</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/ahmadthreeaulad</loc>
+        <lastmod>2023-11-04T09:30:57+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/ahmadthreeaulad20231104093057.jpeg</image:loc>
+    <image:caption>Ahmad Three Aulad</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/fitriani20231103202224</loc>
+        <lastmod>2023-11-03T20:22:24+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Fitriani</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/puja-pratama20231105175425</loc>
+        <lastmod>2023-11-05T17:54:25+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>PUJA PRATAMA</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/achmadbuanaofficial</loc>
+        <lastmod>2023-12-08T12:03:30+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Achmad buana</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/abiluzzihda20231207230919</loc>
+        <lastmod>2023-12-07T23:09:19+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>ABILUZZIHDA</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/naadiya-aniq-sulistiawati20231207231510</loc>
+        <lastmod>2023-12-08T02:56:26+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/naadiya-aniq-sulistiawati2023120723151020231208025612.jpg</image:loc>
+    <image:caption>Naadiya aniq sulistiawati</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/putri-febri-maharrani20231207233055</loc>
+        <lastmod>2023-12-08T21:40:31+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>putri febri maharrani</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/maulana-widi-aditama20231207234426</loc>
+        <lastmod>2023-12-07T23:44:26+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Maulana Widi Aditama</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/nurilhf</loc>
+        <lastmod>2023-12-12T17:39:11+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/nurilhf20231212173911.webp</image:loc>
+    <image:caption>Nuril Habibatul F</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/wildan-ahsanul-falasifi20231208020140</loc>
+        <lastmod>2023-12-08T10:49:38+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Wildan Ahsanul Falasifi</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/selfi-sifiyana20231208052439</loc>
+        <lastmod>2023-12-08T05:24:39+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Selfi Sifiyana</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/afifah-tati-ardiani20231208052653</loc>
+        <lastmod>2023-12-08T05:26:53+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>AFIFAH TATI ARDIANI</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/daniasellanovita</loc>
+        <lastmod>2025-05-29T13:34:53+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/dania-sella-novita20250529133453.jpg</image:loc>
+    <image:caption>Dania Sella Novita</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/ompis</loc>
+        <lastmod>2023-12-08T21:31:48+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/ompis20231208213148.jpg</image:loc>
+    <image:caption>Muhamad Fajar Kurniawan</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/muhammadrizki</loc>
+        <lastmod>2023-12-08T12:37:59+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/muhammadrizki20231208123759.jpeg</image:loc>
+    <image:caption>Muhammad Rizki</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/zellaaurel</loc>
+        <lastmod>2023-12-08T21:19:33+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Zela aurelia pramesti</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/mfailazz</loc>
+        <lastmod>2023-12-08T21:32:38+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>M. Failasuf Dani Ananda</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/dwi-safira20231208215518</loc>
+        <lastmod>2023-12-08T22:03:48+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Dwi Safira</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/abdullah-afnil-hisbana20231208215823</loc>
+        <lastmod>2024-05-12T15:51:35+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Abdullah Afnil Hisbana</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/muhammadariefmaulana</loc>
+        <lastmod>2024-12-27T14:28:43+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/muhammad-arief-maulana20241227142843.jpg</image:loc>
+    <image:caption>Muhammad Arief Maulana</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/ahmad-mushoffal-fikri20250124093814</loc>
+        <lastmod>2025-01-24T09:41:43+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>AHMAD MUSHOFFAL FIKRI</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/nadia-rizky-chairunnisa20250215143703</loc>
+        <lastmod>2026-02-22T06:35:20+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/nadia-rizky-chairunnisa20260222063507.JPG</image:loc>
+    <image:caption>Nadia Rizky Chairunnisa</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/b-amirul-hasan20250215143843</loc>
+        <lastmod>2025-02-15T14:38:43+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>B. Amirul Hasan</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/ajib-athoa-rohman20250224131315</loc>
+        <lastmod>2025-02-26T17:33:03+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/ajib-athoa-rohman20250226173303.JPG</image:loc>
+    <image:caption>Ajib Athoa Rohman</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/muhamad-aydin-alhafiz20250226164109</loc>
+        <lastmod>2026-02-22T06:56:47+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/muhamad-aydin-alhafiz20260222065647.png</image:loc>
+    <image:caption>Muhamad Aydin Alhafiz</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/hussain-abid20250226165218</loc>
+        <lastmod>2025-02-26T16:52:18+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Hussain Abid</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/ilham-ramadhan20250226165751</loc>
+        <lastmod>2025-02-26T16:57:51+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Ilham Ramadhan</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/muhamad-ilham-bintang20250226165808</loc>
+        <lastmod>2025-02-26T18:35:35+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Muhamad Ilham Bintang</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/zacky-aditya-saputra20250226165813</loc>
+        <lastmod>2025-02-26T18:08:58+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Zacky Aditya Saputra</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/rizki-dwi-nur-utomo20250226165818</loc>
+        <lastmod>2025-02-26T17:11:42+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Rizki Dwi Nur Utomo</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/eka-salma-maulida20250226165840</loc>
+        <lastmod>2025-02-26T16:58:40+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Eka Salma Maulida</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/al</loc>
+        <lastmod>2025-04-15T16:40:27+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>ABILUZZIHDA</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/nilauswatululya22</loc>
+        <lastmod>2026-02-22T07:09:07+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/nila-uswatul-ulya20260222070907.JPG</image:loc>
+    <image:caption>Nila Uswatul &#039;Ulya</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/emduin-setya-anggoro20250226165852</loc>
+        <lastmod>2026-02-22T07:05:08+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/emduin-setya-anggoro20260222070508.jpg</image:loc>
+    <image:caption>Emduin Setya Anggoro</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/annas-hidayatuulloh20250226165857</loc>
+        <lastmod>2025-02-26T16:58:57+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Annas hidayatuulloh</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/surya-nur-prasetyo20250226165858</loc>
+        <lastmod>2025-02-26T16:58:59+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Surya Nur Prasetyo</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/angga-muhamad-damar-ali20250226165901</loc>
+        <lastmod>2026-02-22T07:07:36+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/angga-muhamad-damar-ali20260222070736.png</image:loc>
+    <image:caption>ANGGA MUHAMAD DAMAR ALI</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/nabila-septina-rahmajanti20250226165908</loc>
+        <lastmod>2026-02-22T06:37:21+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/nabila-septina-rahmajanti20260222063721.JPG</image:loc>
+    <image:caption>Nabila Septina Rahmajanti</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/herlina-zahra-nurhalisa20250226165909</loc>
+        <lastmod>2025-02-26T19:43:37+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/herlina-zahra-nurhalisa20250226194118.jpg</image:loc>
+    <image:caption>HERLINA ZAHRA NURHALISA</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/nola-dewi-afriliana20250226165922</loc>
+        <lastmod>2025-06-03T15:00:28+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/nola-dewi-afriliana20250603150028.jpg</image:loc>
+    <image:caption>NOLA DEWI AFRILIANA</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/maulida-aulia-zulfa20250226165924</loc>
+        <lastmod>2025-02-27T16:41:42+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Maulida aulia zulfa</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/nannywidati</loc>
+        <lastmod>2025-02-27T06:36:21+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Nanny Widati Istiqomah</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/dinda-anggraeni20250226170002</loc>
+        <lastmod>2025-02-27T16:00:50+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/dinda-anggraeni20250227160050.jpeg</image:loc>
+    <image:caption>DINDA ANGGRAENI</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/muhammad-naufal-arraafi20250226170159</loc>
+        <lastmod>2025-02-26T17:01:59+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Muhammad Naufal Arraafi</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/aedesia20251229095110</loc>
+        <lastmod>2025-12-29T09:51:10+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>aedesia</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/hamid-argo-bromo20260105193132</loc>
+        <lastmod>2026-02-19T16:56:40+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/hamid-argo-bromo20260219165636.jpg</image:loc>
+    <image:caption>HAMID ARGO BROMO</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/fika-amaliya20260105193139</loc>
+        <lastmod>2026-01-05T19:50:14+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Fika Amaliya</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/lanayeager</loc>
+        <lastmod>2026-03-09T00:18:48+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/ahmad-maulana20260309001848.jpg</image:loc>
+    <image:caption>ahmad maulana</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/vita-uswatun-hasanah20260105193215</loc>
+        <lastmod>2026-01-05T19:53:25+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Vita Uswatun Hasanah</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/misbakhul-munir20260105193239</loc>
+        <lastmod>2026-01-05T19:52:16+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Misbakhul Munir</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/alfida-novi-sahara20260105193252</loc>
+        <lastmod>2026-01-05T19:54:49+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/anggota_default.png</image:loc>
+    <image:caption>Alfida Novi Sahara</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/neza-nurul-habibah20260222093621</loc>
+        <lastmod>2026-02-22T09:39:01+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/neza-nurul-habibah20260222093901.png</image:loc>
+    <image:caption>Neza Nurul Habibah</image:caption>
+</image:image>
+    </url>
+    <url>
+        <loc>https://hmjti.unwahas.ac.id/ngabdul-jalil20260222094138</loc>
+        <lastmod>2026-02-22T18:27:54+07:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+    <image:loc>https://hmjti.unwahas.ac.id/assets/anggota/ngabdul-jalil20260222094332.png</image:loc>
+    <image:caption>Ngabdul Jalil</image:caption>
+</image:image>
+    </url>
+</urlset>
